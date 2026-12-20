@@ -1,0 +1,6 @@
+scenario,synthetic_passengers,clearance_minutes
+low,600,60
+central,1200,60
+stress,1800,60
+short_window,1800,30
+surge_peak_15m,1200,15
